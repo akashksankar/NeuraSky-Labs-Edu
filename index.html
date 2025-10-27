@@ -326,6 +326,23 @@
             transition: transform 0.3s;
         }
 
+        /* Style for download links that visually match the buttons */
+        .download-link {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 1rem;
+            transition: transform 0.3s;
+        }
+
+        .download-link:hover {
+            transform: translateY(-2px);
+        }
+
         button:hover {
             transform: translateY(-2px);
         }
@@ -840,25 +857,25 @@
                 <div class="pdf-icon"><i class="fas fa-file-pdf"></i></div>
                 <h3>Prompt Engineering Basics</h3>
                 <p>Learn the fundamentals of crafting effective prompts</p>
-                <button onclick="downloadMaterial('basics')">
+                <a class="download-link" href="https://www.cse.iitd.ac.in/~mausam/courses/col772/spring2023/lectures/22-promptengg.pdf" target="_blank" rel="noopener noreferrer">
                     <i class="fas fa-download"></i> Download
-                </button>
+                </a>
             </div>
             <div class="material-card" data-aos="zoom-in" data-aos-delay="100">
                 <div class="pdf-icon"><i class="fas fa-file-pdf"></i></div>
                 <h3>Advanced Prompt Strategies</h3>
                 <p>Master complex prompting techniques</p>
-                <button onclick="downloadMaterial('advanced')">
+                <a class="download-link" href="https://oa.upm.es/84328/1/book_english_version.pdf" target="_blank" rel="noopener noreferrer">
                     <i class="fas fa-download"></i> Download
-                </button>
+                </a>
             </div>
             <div class="material-card" data-aos="zoom-in" data-aos-delay="200">
                 <div class="pdf-icon"><i class="fas fa-file-pdf"></i></div>
                 <h3>Gemini API Integration</h3>
                 <p>Complete guide to integrating Gemini API</p>
-                <button onclick="downloadMaterial('api')">
+                <a class="download-link" href="https://www.gptaiflow.com/assets/files/2025-01-18-pdf-1-TechAI-Goolge-whitepaper_Prompt%20Engineering_v4-af36dcc7a49bb7269a58b1c9b89a8ae1.pdf" target="_blank" rel="noopener noreferrer">
                     <i class="fas fa-download"></i> Download
-                </button>
+                </a>
             </div>
         </div>
     </section>
